@@ -191,7 +191,7 @@ function formatMessage(message: string) {
 
 export function format(line: string | LogLine): string {
 	const parsed = typeof line == 'object' && line !== null ? line : parse(line);
-	// eslint-disable-next-line @typescript-eslint/no-base-to-string
+	// oxlint-disable-next-line typescript/no-base-to-string
 	if (!parsed) return String(line);
 
 	const { timestamp, thread, level, message } = parsed;

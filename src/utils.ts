@@ -48,7 +48,7 @@ export async function runAs(user: string | null, file: string, args: readonly st
 
 /** Run `task` over `items`, keeping at most `limit` of them in flight. */
 export async function concurrent<T, U>(items: readonly T[], limit: number, task: (item: T, index: number) => Promise<U>): Promise<U[]> {
-	const results: U[] = new Array(items.length);
+	const results: U[] = [];
 	let next = 0;
 
 	async function run() {

@@ -1,6 +1,6 @@
 import { decodeUTF8, encodeUTF8 } from 'utilium';
 
-/* eslint-disable @typescript-eslint/no-duplicate-enum-values */
+/* oxlint-disable typescript/no-duplicate-enum-values */
 export const enum PacketType {
 	/** A command's output. */
 	Value = 0,

@@ -48,7 +48,7 @@ export class Dimension {
 
 	/** Every region file of one kind, sorted by name. */
 	public async regionFiles(kind: RegionKind = 'region'): Promise<RegionFile[]> {
-		const names = await fs.readdir(join(this.path, kind)).catch(() => []);
+		const names: string[] = await fs.readdir(join(this.path, kind)).catch(() => []);
 		const files: RegionFile[] = [];
 		for (const name of names.sort()) {
 			const coords = parseName(name);
